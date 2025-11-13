@@ -38,7 +38,7 @@ I'm currently open for new opportunities. If you're interested in working with m
 ## Places I Currently Work
 
 - [UD Consultancy](https://cl7.nl) - Freelancer
-- [EclecticIQ](https://www.eclecticiq.com/) - Position: Technical Support Engineer
+- [GitLab](https://www.gitlab.com/udokmeci) - Position: Support Engineer
 
 ## Get in Touch
 
