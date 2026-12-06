@@ -1,47 +1,49 @@
-<!--
-**udokmeci/udokmeci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Ugur Dökmeci
 
-Here are some ideas to get you started:
+Platform / DevOps engineer, 15+ years. Currently Platform Engineer at **ING Bank**
+in Payments & Settlements, where I own Elasticsearch provisioning as code and the
+Azure DevOps pipelines behind 28 APIs on OpenShift.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work where infrastructure, CI/CD and security meet — bare metal and KVM through
+Kubernetes and OpenShift, Terraform and Ansible, and the observability stack that
+tells you what actually broke. Before ING: **GitLab** (platform reliability and the
+security scanning products), **EclecticIQ** (platform deployments across 50+
+enterprise environments), and **TR-CERT**, the Turkish national CERT.
 
-# Hi there! 👋 I'm Ugur
+Netherlands · [cl7.nl](https://cl7.nl) · [LinkedIn](https://www.linkedin.com/in/udokmeci/) · u@cl7.nl
 
-Welcome to my GitHub profile! I'm a passionate software developer with expertise in building web and mobile applications using a variety of technologies.
+### What I build
 
-## Tech Stack
+- **[noelk](https://github.com/udokmeci/noelk)** — `qf` / `qs`: CLI log triage for
+  JSON, CSV, TSV, logfmt and tabular data. Kibana-style field filtering and
+  transformation from a pipe, when you don't have an ELK stack in front of you.
+  Go, no dependencies.
+- **[localllm](https://github.com/udokmeci/localllm)** — self-hosted llama.cpp
+  inference for Qwen3.6-27B on an AMD Radeon AI Pro R9700 (RDNA4 / gfx1201, 32 GB
+  VRAM). Vulkan backend, MTP speculative decoding, auto VRAM-fit quant selection,
+  ROCm and Vulkan build scripts, systemd units.
+- **[metuai](https://github.com/udokmeci/metuai)** — a small university assistant:
+  crawler, corpus, LoRA fine-tune of Qwen3-8B, and a hand-graded eval against
+  vanilla.
 
-- **Backend**: Yii2, Node.js, Python
-- **Frontend**: Angular, Ionic
-- **Real-time Communication**: Socket.IO
-- 💬 Ask me about:
-  - Fast Prototyping 
-  - Integrations
-  - DevOps
-  - Freeswitch VOIP
-  - LUA
-  
+### Toolbox
 
-## Open for Hire
+**Orchestration** Kubernetes · OpenShift · Docker · Podman · LXC/LXD · KVM/Proxmox
+**IaC & CD** Terraform · Ansible · Helm · ArgoCD · GitLab CI · GitHub Actions · Azure DevOps
+**Cloud & storage** AWS · GCP · MinIO · Ceph · S3/GCS
+**Data** Elasticsearch · PostgreSQL · Redis
+**Observability** ELK · Grafana · Prometheus · Wazuh · incident response
+**Identity & security** LDAP/AD · SAML SSO (Okta, Azure AD, Keycloak) · SCIM · RBAC · secrets management · system hardening
+**Languages** Go · Python · Bash · Ruby · TypeScript
+**Linux** RHEL · Rocky · AlmaLinux · CentOS · Fedora · Debian/Ubuntu
 
-I'm currently open for new opportunities. If you're interested in working with me or have a project idea, feel free to reach out! Please [schedule a meeting](https://calendly.com/udcon).
+GitLab Certified CI/CD · CompTIA Security+ (ce)
 
+### Elsewhere
 
-## Places I Currently Work
+Most of my 2022–2026 output lives in private and internal repositories. Some of it
+is public on [gitlab.com/udokmeci](https://gitlab.com/udokmeci), from my time on
+GitLab's support engineering team.
 
-- [UD Consultancy](https://cl7.nl) - Freelancer
-- [GitLab](https://www.gitlab.com/udokmeci) - Position: Support Engineer
-
-## Get in Touch
-
-- LinkedIn: [Ugur Dokmeci](https://www.linkedin.com/in/udokmeci/)
-- Email: u@cl7.nl
-Feel free to explore my repositories and don't hesitate to contact me if you have any questions or collaboration ideas!
+Open to platform / SRE / infrastructure roles in the Netherlands and remote-EU.
+Easiest way to reach me is [a short call](https://calendly.com/udcon) or u@cl7.nl.
